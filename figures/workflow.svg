@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="150" viewBox="0 0 980 150" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="150" fill="white"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <!-- boxes: x = 10, 205, 400, 595, 790 ; width 180 -->
+  <g font-size="14" fill="#123">
+    <rect x="10" y="35" width="180" height="80" rx="10" fill="#e8f1fb" stroke="#3a6ea5"/>
+    <text x="100" y="68" text-anchor="middle" font-weight="bold">1. Collect data</text>
+    <text x="100" y="90" text-anchor="middle" font-size="12">NESO demand + weather</text>
+    <text x="100" y="106" text-anchor="middle" font-size="12">(open, free to use)</text>
+
+    <rect x="205" y="35" width="180" height="80" rx="10" fill="#e8f1fb" stroke="#3a6ea5"/>
+    <text x="295" y="68" text-anchor="middle" font-weight="bold">2. Clean &amp; summarise</text>
+    <text x="295" y="90" text-anchor="middle" font-size="12">Half-hourly readings</text>
+    <text x="295" y="106" text-anchor="middle" font-size="12">to one value per day</text>
+
+    <rect x="400" y="35" width="180" height="80" rx="10" fill="#e8f1fb" stroke="#3a6ea5"/>
+    <text x="490" y="68" text-anchor="middle" font-weight="bold">3. Look for patterns</text>
+    <text x="490" y="90" text-anchor="middle" font-size="12">Time of day, weekday,</text>
+    <text x="490" y="106" text-anchor="middle" font-size="12">season, temperature</text>
+
+    <rect x="595" y="35" width="180" height="80" rx="10" fill="#e8f1fb" stroke="#3a6ea5"/>
+    <text x="685" y="68" text-anchor="middle" font-weight="bold">4. Forecast &amp; test</text>
+    <text x="685" y="90" text-anchor="middle" font-size="12">Predict next 7 days,</text>
+    <text x="685" y="106" text-anchor="middle" font-size="12">check against reality</text>
+
+    <rect x="790" y="35" width="180" height="80" rx="10" fill="#eaf6ec" stroke="#3d8b4f"/>
+    <text x="880" y="68" text-anchor="middle" font-weight="bold">5. Use the answer</text>
+    <text x="880" y="90" text-anchor="middle" font-size="12">Plan buying, staffing</text>
+    <text x="880" y="106" text-anchor="middle" font-size="12">and energy costs</text>
+  </g>
+  <g stroke="#555" stroke-width="2">
+    <line x1="192" y1="75" x2="201" y2="75" marker-end="url(#arrow)"/>
+    <line x1="387" y1="75" x2="396" y2="75" marker-end="url(#arrow)"/>
+    <line x1="582" y1="75" x2="591" y2="75" marker-end="url(#arrow)"/>
+    <line x1="777" y1="75" x2="786" y2="75" marker-end="url(#arrow)"/>
+  </g>
+</svg>

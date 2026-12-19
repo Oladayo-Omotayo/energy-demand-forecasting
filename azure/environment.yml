@@ -1,0 +1,17 @@
+# Azure ML environment definition for the retraining pipeline.
+# Register once with:
+#   az ml environment create --name energy-demand-env --version 1 \
+#       --conda-file azure/environment.yml --image mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04
+name: energy-demand-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pandas>=2.0
+      - numpy>=1.26
+      - scikit-learn>=1.3
+      - statsmodels>=0.14
+      - matplotlib>=3.8

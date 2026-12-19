@@ -1,0 +1,8 @@
+# Raw / processed data is downloaded by src/download_data.py — never committed
+data/
+*.csv
+!results/backtest_predictions.csv
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
