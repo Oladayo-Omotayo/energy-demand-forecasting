@@ -27,7 +27,7 @@ stored in this repository — a script downloads it fresh from the source.
    week, across the seasons, and with temperature.
 4. **Built three forecasting methods and tested them fairly** — each week
    through 2025, every method had to predict the following seven days using
-   only information available at the time, and its predictions were then
+   only data from before each origin (in live use, NESO publication lag would also need handling), and its predictions were then
    checked against what really happened. This was repeated 52 times, so the
    results below cover a full year of genuine out-of-sample forecasts.
 5. **Compared the methods against a simple rule of thumb** ("next Tuesday will
